@@ -207,10 +207,10 @@ html, body {
 }
 @media (max-width: 768px) {
   .first-date__img:first-child {
-    left: 13.5%;
+    left: 13.9%;
     top: 25%;
     width: 36.2%;
-    clip-path: polygon(0% 0%, 70% 0%, 85% 4.8%, 93% 12%, 98.7% 26%, 98% 38%, 97% 38%, 94% 49%, 85% 63%, 70% 81%, 64% 100%, 0% 100%);
+    clip-path: polygon(0% 0%, 70% 0%, 85% 4.8%, 93% 12%, 98.7% 26%, 98% 38%, 97% 38%, 94% 49%, 85% 64%, 70% 82%, 64% 100%, 0% 100%);
   }
 }
 @media (max-width: 375px) {
@@ -346,13 +346,13 @@ html, body {
   }
   .roses__rose-img:first-child {
     top: 93vw;
-    left: 22.3vw;
+    left: 22.6vw;
     width: 31.1vw;
     height: 31vw;
     transform: translate(-50%, -50%) rotate(-20.5deg);
   }
   .roses__rose-img:last-child {
-    top: 94vw;
+    top: 93vw;
     left: 75.45vw;
     width: 31vw;
     height: 31vw;
@@ -369,15 +369,15 @@ html, body {
   .roses__rose-img:first-child {
     top: 92vw;
     left: 20.6vw;
-    width: 31.1vw;
+    width: 31.2vw;
     height: 31vw;
     transform: translate(-50%, -50%) rotate(-20.5deg);
   }
   .roses__rose-img:last-child {
-    top: 93vw;
-    left: 73.3vw;
+    top: 92vw;
+    left: 73.2vw;
     width: 31vw;
-    height: 31vw;
+    height: 32vw;
     transform: translate(-50%, -50%) rotate(20.5deg);
   }
 }
