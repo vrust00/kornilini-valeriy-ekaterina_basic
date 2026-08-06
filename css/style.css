@@ -339,13 +339,13 @@ html, body {
 }
 @media (max-width: 768px) {
   .roses__rose-img {
-    top: 81vw;
+    top: 80vw;
     left: 48.5vw;
     width: 31vw;
     height: 31vw;
   }
   .roses__rose-img:first-child {
-    top: 94vw;
+    top: 93vw;
     left: 22.3vw;
     width: 31.1vw;
     height: 31vw;
@@ -361,20 +361,20 @@ html, body {
 }
 @media (max-width: 375px) {
   .roses__rose-img {
-    top: 81vw;
+    top: 80vw;
     left: 48vw;
     width: 31.2vw;
     height: 31vw;
   }
   .roses__rose-img:first-child {
-    top: 93vw;
-    left: 22.1vw;
+    top: 92vw;
+    left: 20.6vw;
     width: 31.1vw;
     height: 31vw;
     transform: translate(-50%, -50%) rotate(-20.5deg);
   }
   .roses__rose-img:last-child {
-    top: 94vw;
+    top: 93vw;
     left: 73.3vw;
     width: 31vw;
     height: 31vw;
@@ -571,9 +571,9 @@ html, body {
   text-align: center;
   padding-top: 5.5vw;
 }
-.loveis__video {
+.loveis__photo {
   position: absolute;
-  top: 37%;
+  top: 34.2%;
   left: 59%;
   background-color: lightgrey;
   width: 28%;
@@ -589,7 +589,7 @@ html, body {
   z-index: 3;
   pointer-events: none;
 }
-.loveis__animation-img:first-of-type {
+.loveis__animation-img:nth-of-type(2) {
   top: 80%;
   left: 36%;
   width: 3.5%;
@@ -646,7 +646,7 @@ html, body {
     height: 60%;
   }
 }
-.video-collage__video {
+.video-collage__photo {
   position: absolute;
   width: 90%;
   height: 77%;
@@ -692,7 +692,7 @@ html, body {
   position: relative;
   height: 117vw;
 }
-.finish__video {
+.finish__photo {
   position: absolute;
   background-color: lightgrey;
   left: 32%;

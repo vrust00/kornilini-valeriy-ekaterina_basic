@@ -16,9 +16,9 @@
       padding-top: 5.5vw;
    }
    // Изображение (иконка, декоративный элемент)
-   &__video {
+   &__photo {
       position: absolute;
-      top:37%;
+      top: 34.2%;
       left:59%;
       background-color: lightgrey;
       width: 28%;                // подберите размер под дизайн
@@ -32,12 +32,12 @@
    // Блок с анимацией (например, плавающие элементы)
    &__animation-img {
    position: absolute;
-   display: block;           // чтобы корректно отображались размеры
+   display: block;          
    z-index: 3;
    pointer-events: none;
    
    
-   &:first-of-type {
+   &:nth-of-type(2) {
       top: 80%;
       left: 36%;
       width: 3.5%;

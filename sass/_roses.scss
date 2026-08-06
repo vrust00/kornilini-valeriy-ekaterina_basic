@@ -76,13 +76,13 @@
 
     // 📱 Планшеты (≤ 768px)
     @media (max-width: 768px) {
-      top: 81vw;          // 65 * 1.246
+      top: 80vw;          // 65 * 1.246
       left: 48.5vw;       // 34 * 1.246
       width: 31vw;
       height: 31vw;
 
       &:first-child {
-        top: 94vw;        // 77 * 1.234
+        top: 93vw;        // 77 * 1.234
         left: 22.3vw;      // 7.5 * 1.234
         width: 31.1vw;
         height: 31vw;
@@ -100,21 +100,21 @@
 
     // 📱 Мобильные (≤ 375px)
     @media (max-width: 375px) {
-      top: 81vw;          // 65 * 1.246
+      top: 80vw;          // 65 * 1.246
       left: 48vw;         // 32 * 1.246
       width: 31.2vw;
       height: 31vw;
 
       &:first-child {
-        top: 93vw;        // 77 * 1.234
-        left: 22.1vw;      // 5 * 1.234
+        top: 92vw;        // 77 * 1.234
+        left: 20.6vw;      // 5 * 1.234
         width: 31.1vw;
         height: 31vw;
         transform: translate(-50%, -50%) rotate(-20.5deg);
       }
 
       &:last-child {
-        top: 94vw;        // 78 * 1.231
+        top: 93vw;        // 78 * 1.231
         left: 73.3vw;     // 58 * 1.231
         width: 31vw;
         height: 31vw;
