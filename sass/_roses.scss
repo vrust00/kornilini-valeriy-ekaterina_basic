@@ -102,13 +102,13 @@
     @media (max-width: 375px) {
       top: 80vw;          // 65 * 1.246
       left: 48vw;         // 32 * 1.246
-      width: 31.4vw;
+      width: 31.2vw;
       height: 31vw;
 
       &:first-child {
         top: 92vw;        // 77 * 1.234
         left: 20.6vw;      // 5 * 1.234
-        width: 31.1vw;
+        width: 31.2vw;
         height: 31vw;
         transform: translate(-50%, -50%) rotate(-20.5deg);
       }
@@ -116,7 +116,7 @@
       &:last-child {
         top: 92vw;        // 78 * 1.231
         left: 73.3vw;     // 58 * 1.231
-        width: 32vw;
+        width: 31vw;
         height: 32vw;
         transform: translate(-50%, -50%) rotate(20.5deg);
       }
